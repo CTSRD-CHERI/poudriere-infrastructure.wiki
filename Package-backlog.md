@@ -1,5 +1,3 @@
-# Package backlog
-
 The following list includes software that has been ported to CHERI and should be added to the [freebsd-ports](https://github.com/CTSRD-CHERI/freebsd-ports) fork.
 
 | Port           | Version | Branch                                                  | State                                       |
