@@ -3,3 +3,4 @@ Welcome to the Poudriere infrastructure wiki. This space will include informatio
 # Packages
 
 * [[Package backlog]]
+* [[Package configuration]]
