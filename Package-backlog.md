@@ -1,3 +1,5 @@
+## Already ported
+
 The following list includes software that has been ported to CHERI and should be added to the [freebsd-ports](https://github.com/CTSRD-CHERI/freebsd-ports) fork.
 
 | Port                 | Version | Patch                                                   | State                                       |
@@ -10,3 +12,22 @@ The following list includes software that has been ported to CHERI and should be
 | sysutils/seatd       | ?       | https://people.freebsd.org/~br/seatd_dri.patch          | working with the patch                      |
 | x11-toolkits/wlroots | devel   | https://people.freebsd.org/~br/wlroots.patch            | requires the latest development branch      |
 | x11-wm/sway          | devel   | -                                                       | requires the latest development branch without additional changes |
+
+## Desirable packages
+| Port                 | Notes |
+| devel/bison          ||
+| devel/cmake          ||
+| devel/gh             | Requires go so low priority |
+| devel/git-lfs        ||
+| devel/ninja          ||
+| devel/pkgconf        ||
+| devel/swig           ||
+| misc/cloc            ||
+| net/nss_ldap         ||
+| new/rsync            ||
+| net/samba413         | version matters on so far as we need something for cheribuild and qemu |
+| security/sudo        ||
+| sysutils/tmux        ||
+| textproc/jq          ||
+| www/lynx             ||
+
