@@ -1,6 +1,6 @@
 ## Already ported
 
-The following list includes software that has been ported to CHERI and should be added to the [freebsd-ports](https://github.com/CTSRD-CHERI/freebsd-ports) fork.
+The following list includes software that has been ported to CHERI and should be added to the [cheribsd-ports](https://github.com/CTSRD-CHERI/cheribsd-ports) repository.
 
 | Port                 | Version | Patch                                                   | State                                       |
 | -------------------- | ------- | ------------------------------------------------------- | ------------------------------------------- |
