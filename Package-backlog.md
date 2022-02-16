@@ -29,7 +29,7 @@ The following list includes software that has been ported to CHERI and should be
 | misc/cloc            | |
 | net/nss_ldap         | |
 | new/rsync            | |
-| net/samba413         | version matters on so far as we need something for cheribuild and qemu |
+| net/samba413         | version matters only so far as we need something for cheribuild and qemu |
 | security/gnupg       | |
 | security/sudo        | |
 | sysutils/tmux        | |
