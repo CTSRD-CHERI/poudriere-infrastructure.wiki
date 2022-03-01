@@ -26,6 +26,7 @@ The following list includes software that has been ported to CHERI and should be
 | devel/pkgconf        | |
 | devel/swig           | |
 | editors/vim          | |
+| graphics/ImageMagick7-nox11 | Requested by gp472@ |
 | misc/cloc            | |
 | net/nss_ldap         | |
 | new/rsync            | |
