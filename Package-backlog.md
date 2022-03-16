@@ -25,7 +25,7 @@ In the following table the packages which we have tried to build are marked as Y
 | devel/gh             | | go | Requires go so low priority |
 | devel/git            | N | 
 | devel/git-lfs        | |
-| devel/ninja          | |
+| devel/ninja          | N | python3.8 | |
 | devel/pkgconf        | |
 | devel/swig           | |
 | editors/vim          | N | libffi | |
