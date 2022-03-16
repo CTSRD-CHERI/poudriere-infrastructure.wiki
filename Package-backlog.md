@@ -15,22 +15,23 @@ The following list includes software that has been ported to CHERI and should be
 
 ## Desirable packages
 
-| Port                 | Notes |
-| -------------------- | ------ |
+| Port                 | Builds?  | Failing Dependencies | Notes |
+| -------------------- | -------- | ---------------------| ------ |
 | devel/bison          | |
 | devel/cmake          | |
 | devel/cscope         | |
-| devel/gh             | Requires go so low priority |
+| devel/gh             | | go | Requires go so low priority |
+| devel/git            | N | 
 | devel/git-lfs        | |
 | devel/ninja          | |
 | devel/pkgconf        | |
 | devel/swig           | |
-| editors/vim          | |
-| graphics/ImageMagick7-nox11 | Requested by gp472@ |
+| editors/vim          | N | libffi | |
+| graphics/ImageMagick7-nox11 | | | Requested by gp472@ |
 | misc/cloc            | |
 | net/nss_ldap         | |
 | new/rsync            | |
-| net/samba413         | version matters only so far as we need something for cheribuild and qemu |
+| net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
 | security/gnupg       | |
 | security/sudo        | |
 | sysutils/tmux        | |
