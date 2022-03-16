@@ -15,6 +15,8 @@ The following list includes software that has been ported to CHERI and should be
 
 ## Desirable packages
 
+In the following table the packages which we have tried to build are marked as Y or N in the Builds? column and we now list out the failing dependencies.
+
 | Port                 | Builds?  | Failing Dependencies | Notes |
 | -------------------- | -------- | ---------------------| ------ |
 | devel/bison          | |
