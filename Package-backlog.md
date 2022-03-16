@@ -19,8 +19,8 @@ In the following table the packages which we have tried to build are marked as Y
 
 | Port                 | Builds?  | Failing Dependencies | Notes |
 | -------------------- | -------- | ---------------------| ------ |
-| devel/bison          | |
-| devel/cmake          | |
+| devel/bison          | N | perl | |
+| devel/cmake          | N | libffi | |
 | devel/cscope         | |
 | devel/gh             | | go | Requires go so low priority |
 | devel/git            | N | 
