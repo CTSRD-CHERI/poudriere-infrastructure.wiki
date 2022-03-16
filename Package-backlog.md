@@ -21,7 +21,7 @@ In the following table the packages which we have tried to build are marked as Y
 | -------------------- | -------- | ---------------------| ------ |
 | devel/bison          | N | perl | |
 | devel/cmake          | N | libffi | |
-| devel/cscope         | |
+| devel/cscope         | Y |
 | devel/gh             | | go | Requires go so low priority |
 | devel/git            | N | 
 | devel/git-lfs        | |
