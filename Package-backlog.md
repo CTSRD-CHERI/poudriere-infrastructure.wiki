@@ -37,5 +37,5 @@ In the following table the packages which we have tried to build are marked as Y
 | net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
 | security/gnupg       | N | libffi, rhash | |
 | sysutils/tmux        | N | | checking for working strtonum... configure: error: |
-| textproc/jq          | |
+| textproc/jq          | N | perl | 
 | www/lynx             | |
