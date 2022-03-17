@@ -34,7 +34,7 @@ In the following table the packages which we have tried to build are marked as Y
 | net/nss_ldap         | N | perl | |
 | new/rsync            | N | libffi | |
 | net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
-| security/gnupg       | |
+| security/gnupg       | N | libffi, rhash | |
 | security/sudo        | |
 | sysutils/tmux        | |
 | textproc/jq          | |
