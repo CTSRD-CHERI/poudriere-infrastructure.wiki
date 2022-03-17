@@ -38,4 +38,4 @@ In the following table the packages which we have tried to build are marked as Y
 | security/gnupg       | N | libffi, rhash | |
 | sysutils/tmux        | N | | checking for working strtonum... configure: error: |
 | textproc/jq          | N | perl | 
-| www/lynx             | |
+| www/lynx             | N | perl |
