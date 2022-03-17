@@ -25,7 +25,7 @@ In the following table the packages which we have tried to build are marked as Y
 | devel/cmake          | N | libffi | |
 | devel/gh             | | go | Requires go so low priority |
 | devel/git            | N | 
-| devel/git-lfs        | |
+| devel/git-lfs        | N | libffi, perl | |
 | devel/ninja          | N | python3.8 | |
 | devel/pkgconf        | |
 | devel/swig           | N | swig fails on the configure step | |
