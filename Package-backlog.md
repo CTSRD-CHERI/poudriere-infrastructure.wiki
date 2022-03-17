@@ -35,7 +35,7 @@ In the following table the packages which we have tried to build are marked as Y
 | new/rsync            | N | libffi | |
 | net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
 | security/gnupg       | N | libffi, rhash | |
-| security/sudo        | |
+| security/sudo        | Y |
 | sysutils/tmux        | |
 | textproc/jq          | |
 | www/lynx             | |
