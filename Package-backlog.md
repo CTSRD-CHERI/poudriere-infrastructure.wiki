@@ -30,7 +30,7 @@ In the following table the packages which we have tried to build are marked as Y
 | devel/swig           | N | swig fails on the configure step | |
 | editors/vim          | N | libffi | |
 | graphics/ImageMagick7-nox11 | | | Requested by gp472@ |
-| misc/cloc            | |
+| misc/cloc            | N | perl | |
 | net/nss_ldap         | |
 | new/rsync            | |
 | net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
