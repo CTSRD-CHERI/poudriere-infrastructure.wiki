@@ -27,7 +27,7 @@ In the following table the packages which we have tried to build are marked as Y
 | devel/git-lfs        | |
 | devel/ninja          | N | python3.8 | |
 | devel/pkgconf        | |
-| devel/swig           | |
+| devel/swig           | N | swig fails on the configure step | |
 | editors/vim          | N | libffi | |
 | graphics/ImageMagick7-nox11 | | | Requested by gp472@ |
 | misc/cloc            | |
