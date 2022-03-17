@@ -31,8 +31,8 @@ In the following table the packages which we have tried to build are marked as Y
 | editors/vim          | N | libffi | |
 | graphics/ImageMagick7-nox11 | | | Requested by gp472@ |
 | misc/cloc            | N | perl | |
-| net/nss_ldap         | |
-| new/rsync            | |
+| net/nss_ldap         | N | perl | |
+| new/rsync            | N | libffi | |
 | net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
 | security/gnupg       | |
 | security/sudo        | |
