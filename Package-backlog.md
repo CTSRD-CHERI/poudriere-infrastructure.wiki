@@ -4,38 +4,45 @@ The following list includes software that has been ported to CHERI and should be
 
 | Port                 | Version | Patch                                                   | State                                       |
 | -------------------- | ------- | ------------------------------------------------------- | ------------------------------------------- |
-| devel/cscope         | 15.9    |                                                                | packaged |
 | graphics/libdrm      | ?       | [[1]](https://people.freebsd.org/~br/drm_hack_panfrost.patch)  | working with the patch                      |
 | graphics/mesa-dri    | ?       | [[1]](https://people.freebsd.org/~br/mesa3d_panfrost.patch)    | working with the patch                      |
-| lang/perl5.32        | 5.32    | [[1]](https://github.com/CTSRD-CHERI/perl5)                    | packaged |
-| ports-mgmt/pkg       | 1.17.5  | [[1]](https://github.com/CTSRD-CHERI/pkg/tree/1.17.5-cheriabi) | packaged                                    |
-| security/sudo        | 1.9.10  |                                                                | packaged                |
 | shells/bash          | 5.0     | [[1]](https://github.com/CTSRD-CHERI/bash)                     | patches in the branch                       |
 | sysutils/seatd       | ?       | [[1]](https://people.freebsd.org/~br/seatd_dri.patch)          | working with the patch                      |
 | x11-toolkits/wlroots | devel   | [[1]](https://people.freebsd.org/~br/wlroots.patch)            | requires the latest development branch      |
 | x11-wm/sway          | devel   | -                                                       | requires the latest development branch without additional changes |
 
-## Desirable packages
+## Already packaged and previously requested
 
-In the following table the packages which we have tried to build are marked as Y or N in the Builds? column and we now list out the failing dependencies.
+Important requested packages that and are available at pkg.CheriBSD.org now.
 
-| Port                 | Builds?  | Failing Dependencies | Notes |
-| -------------------- | -------- | ---------------------| ------ |
-| devel/bison          | N | perl | |
-| devel/cmake          | N | libffi | |
-| devel/gh             | | go | Requires go so low priority |
-| devel/git            | Y | 
-| devel/git-lfs        | N | libffi, perl | |
-| devel/ninja          | N | python3.8 | |
-| devel/pkgconf        | |
-| devel/swig           | N | swig fails on the configure step | |
-| editors/vim          | N | libffi | |
-| graphics/ImageMagick7-nox11 | | | Requested by gp472@ |
-| misc/cloc            | N | perl | |
-| net/nss_ldap         | N | perl | |
-| net/rsync            | Y | | |
-| net/samba413         | | | version matters only so far as we need something for cheribuild and qemu |
-| security/gnupg       | N | libffi, rhash | |
-| sysutils/tmux        | N | | checking for working strtonum... configure: error: |
-| textproc/jq          | N | perl | 
-| www/lynx             | N | perl |
+| Port                 |
+| -------------------- |
+| devel/cscope         |
+| devel/git            |
+| devel/pkgconf        | 
+| lang/perl5.32        |
+| net/rsync            |
+| ports-mgmt/pkg       |
+| security/sudo        |
+
+## Requested packages
+
+Important requested packages that aren't available yet.
+
+| Port                 | Failing Dependencies | Notes |
+| -------------------- | ---------------------| ------ |
+| devel/bison          | perl | |
+| devel/cmake          | libffi | |
+| devel/gh             | go | Requires go so low priority |
+| devel/git-lfs        | libffi, perl | |
+| devel/ninja          | python3.8 | |
+| devel/swig           | swig fails on the configure step | |
+| editors/vim          | libffi | |
+| graphics/ImageMagick7-nox11 | python3.8 | Requested by gp472@ |
+| misc/cloc            | perl | |
+| net/nss_ldap         | perl | |
+| net/samba413         | | version matters only so far as we need something for cheribuild and qemu |
+| security/gnupg       | libffi, rhash | |
+| sysutils/tmux        | | checking for working strtonum... configure: error: |
+| textproc/jq          | perl | 
+| www/lynx             | perl |
