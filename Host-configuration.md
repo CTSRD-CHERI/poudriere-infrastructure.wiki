@@ -1,4 +1,4 @@
-**WARNING: below information might be outdated as the main development focus is on the poudriere-remote.sh script**
+**WARNING: below information might be outdated as the main development focus is on the poudriere-remote.sh script.**
 
 Since [poudriere-remote.sh](../blob/master/poudriere-remote.sh) requires root access via sudo to a remote host to automatically bootstrap Poudriere and build packages, some users might prefer to create a Poudriere host manually. In such case, you can follow these instructions:
 
