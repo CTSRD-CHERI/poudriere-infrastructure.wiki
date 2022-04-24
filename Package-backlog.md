@@ -34,7 +34,7 @@ A package can be requested for:
 * CheriABI (aarch64c, riscv64c) in case a user wants to develop or use
   CHERI-enabled software. A resulting package will be potentially unstable and
   experimental;
-* Plain ABI (aarch64, riscv64) in case a user wants to use software that cannot
+* Hybrid ABI (aarch64, riscv64) in case a user wants to use software that cannot
   be easily adapted to CheriABI or they would like to have a stable alternative
   for a CheriABI package that might crash;
 * Any ABI in case a user needs to use software and it does not matter what ABI
