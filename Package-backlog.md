@@ -7,7 +7,7 @@ The following list includes software that has been ported to CHERI and should be
 | graphics/libdrm      | ?       | [[1]](https://people.freebsd.org/~br/drm_hack_panfrost.patch)  | working with the patch                      |
 | graphics/mesa-dri    | ?       | [[1]](https://people.freebsd.org/~br/mesa3d_panfrost.patch)    | working with the patch                      |
 | shells/bash          | 5.0     | [[1]](https://github.com/CTSRD-CHERI/bash)                     | patches in the branch                       |
-| sysutils/plasma5-kinfocenter | devel | [[1]](https://people.freebsd.org/~br/patch.plasma5-kinfocenter.txt) |
+| sysutils/plasma5-kinfocenter | devel | [[1]](https://people.freebsd.org/~br/patch.plasma5-kinfocenter.txt) | patch
 |
 | sysutils/seatd       | ?       | [[1]](https://people.freebsd.org/~br/seatd_dri.patch)          | working with the patch                      |
 | www/firefox          | 99.0    | [[1]](https://people.freebsd.org/~br/patch.firefox.txt)        | working hybrid ABI version with the patch   |
