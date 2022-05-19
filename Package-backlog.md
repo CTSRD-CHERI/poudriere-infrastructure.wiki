@@ -8,7 +8,7 @@ The following list includes software that has been ported to CHERI and should be
 | graphics/mesa-dri    | 21.3.8  | [[1]](https://people.freebsd.org/~br/mesa3d_panfrost.patch)    | working with the patch                      |
 | shells/bash          | 5.0     | [[1]](https://github.com/CTSRD-CHERI/bash)                     | patches in the branch                       |
 | sysutils/plasma5-kinfocenter | devel | [[1]](https://people.freebsd.org/~br/patch.plasma5-kinfocenter.txt) | patch                                                
-| sysutils/seatd       | ?       | [[1]](https://people.freebsd.org/~br/seatd_dri.patch)          | working with the patch                      |
+| sysutils/seatd       | [head](https://github.com/kennylevinsen/seatd)       | [[1]](https://people.freebsd.org/~br/seatd_dri.patch)          | working with the patch                      |
 | www/firefox          | 99.0    | [[1]](https://people.freebsd.org/~br/patch.firefox.txt)        | working hybrid ABI version with the patch   |
 | x11-toolkits/wlroots | devel   | [[1]](https://people.freebsd.org/~br/wlroots.patch)            | requires the latest development branch      |
 | x11-wm/sway          | devel   | -                                                              | requires the latest development branch without additional changes |
