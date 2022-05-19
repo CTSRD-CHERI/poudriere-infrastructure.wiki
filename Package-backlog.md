@@ -4,7 +4,7 @@ The following list includes software that has been ported to CHERI and should be
 
 | Port                 | Version | Patch                                                          | State                                       |
 | -------------------- | ------- | -------------------------------------------------------------- | ------------------------------------------- |
-| graphics/libdrm      | ?       | [[1]](https://people.freebsd.org/~br/drm_hack_panfrost.patch)  | working with the patch                      |
+| graphics/libdrm      | [head](https://gitlab.freedesktop.org/mesa/drm)        | [[1]](https://people.freebsd.org/~br/drm_hack_panfrost.patch)  | working with the patch                      |
 | graphics/mesa-dri    | 21.3.8  | [[1]](https://people.freebsd.org/~br/mesa3d_panfrost.patch)    | working with the patch                      |
 | shells/bash          | 5.0     | [[1]](https://github.com/CTSRD-CHERI/bash)                     | patches in the branch                       |
 | sysutils/plasma5-kinfocenter | devel | [[1]](https://people.freebsd.org/~br/patch.plasma5-kinfocenter.txt) | patch                                                
