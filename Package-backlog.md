@@ -10,8 +10,8 @@ The following list includes software that has been ported to CHERI and should be
 | sysutils/plasma5-kinfocenter | devel | [[1]](https://people.freebsd.org/~br/patch.plasma5-kinfocenter.txt) | patch                                                
 | sysutils/seatd       | [head](https://github.com/kennylevinsen/seatd)       | [[1]](https://people.freebsd.org/~br/seatd_dri.patch)          | working with the patch                      |
 | www/firefox          | 99.0    | [[1]](https://people.freebsd.org/~br/patch.firefox.txt)        | working hybrid ABI version with the patch   |
-| x11-toolkits/wlroots | devel   | [[1]](https://people.freebsd.org/~br/wlroots.patch)            | requires the latest development branch      |
-| x11-wm/sway          | devel   | -                                                              | requires the latest development branch without additional changes |
+| x11-toolkits/wlroots | [head](https://gitlab.freedesktop.org/wlroots/wlroots)   | [[1]](https://people.freebsd.org/~br/wlroots.patch)            | requires the latest development branch      |
+| x11-wm/sway          | [head](https://github.com/swaywm/sway)   | -                                                              | requires the latest development branch without additional changes |
 
 ## Already packaged and previously requested
 
