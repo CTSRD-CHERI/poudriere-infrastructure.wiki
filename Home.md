@@ -4,7 +4,6 @@ Welcome to the Poudriere infrastructure wiki. This space will include informatio
 
 * [[Host configuration]]
 
-# Packages
+# Ports and packages
 
-* [[Package backlog]]
-* [[Package configuration]]
+See the [CheriBSD ports wiki](https://github.com/CTSRD-CHERI/cheribsd-ports/wiki).
